@@ -24,7 +24,7 @@ $articles = [
 <div class="utility"><div class="wrap"><span>کلینیک تغذیه زی دایت <b>·</b> رفسنجان</span><a href="tel:09140618916" dir="ltr">0914 061 8916</a></div></div>
 <header><div class="wrap nav">
     <a class="brand" href="/"><img src="/assets/logo.png" alt="ZeeDiet"><span>کلینیک تغذیه</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>منو</button>
+    <button class="menu-toggle" type="button" aria-label="منو" aria-expanded="false" aria-controls="main-nav" hidden><svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6l-12 12"/></svg></button>
     <nav id="main-nav" aria-label="منوی اصلی"><a href="#about">درباره من</a><a href="#plans">برنامه‌های غذایی</a><a href="#equipment">تجهیزات مطب</a><a href="#articles">مجله تغذیه</a><a href="#contact">تماس با ما</a></nav>
     <a class="button" href="#reservation">رزرو وقت مشاوره ↖</a>
 </div></header>

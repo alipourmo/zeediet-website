@@ -102,9 +102,17 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #b52a
 .time-footer{margin-top:10px;display:flex;justify-content:stretch}
 .time-done{width:100%;background:var(--brand);color:#fff;min-height:36px}
 .time-done:hover:not(:disabled){background:#c92d47}
+.menu-toggle svg{width:22px;height:22px;display:block}
+.menu-toggle .icon-close{display:none}
+.menu-toggle[aria-expanded="true"] .icon-menu{display:none}
+.menu-toggle[aria-expanded="true"] .icon-close{display:block}
 @media(max-width:800px){
-  .nav{min-height:70px}
-  .brand img{width:118px;height:36px}
+  .nav{min-height:70px;gap:8px;justify-content:flex-start}
+  .brand{order:0}
+  .brand img{width:112px;height:34px}
+  .nav>.button{order:1;margin-inline-start:auto;padding:9px 13px;font-size:13px;box-shadow:0 3px 0 #c82c45}
+  .menu-toggle{order:2;width:42px;height:42px;padding:0;align-items:center;justify-content:center;border-radius:11px;border-color:#eadcdb;color:var(--ink);flex-shrink:0}
+  .menu-toggle:hover{background:#fff0ee;border-color:#e4bfc3;color:var(--brand)}
   .hero-grid{grid-template-columns:1fr;min-height:0;gap:4px;padding-block:30px 16px}
   h1{font-size:clamp(48px,11vw,72px);margin:14px 0}
   .hero-copy p{font-size:16px;margin-bottom:16px}
@@ -122,3 +130,7 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #b52a
   .equipment-copy{padding:12px}
 }
 @media(max-width:480px){.equipment-grid{grid-template-columns:1fr}}
+@media(max-width:420px){
+  .brand img{width:96px;height:30px}
+  .nav>.button{padding:8px 10px;font-size:12px}
+}
