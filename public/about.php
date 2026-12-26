@@ -29,12 +29,11 @@ $specialties = [
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>درباره من | زهرا رنجبر - کلینیک تغذیه زی دایت</title>
 <meta name="description" content="آشنایی با زهرا رنجبر، کارشناس ارشد تغذیه بالینی و رژیم درمان‌گر (شماره نظام پزشکی ت-۹۱۹۲) در کلینیک تغذیه زی دایت رفسنجان">
-<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=5">
-<script src="/js/site.js?v=5" defer></script>
-<link rel="stylesheet" href="/css/brand.css?v=5">
+<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=6">
+<script src="/js/site.js?v=6" defer></script>
+<link rel="stylesheet" href="/css/brand.css?v=6">
 </head>
 <body>
-<div class="utility"><div class="wrap"><span>کلینیک تغذیه زی دایت <b>·</b> رفسنجان</span><a href="tel:09140618916" dir="ltr">0914 061 8916</a></div></div>
 <header><div class="wrap nav">
     <a class="brand" href="/"><img src="/assets/logo.png" alt="ZeeDiet"><span>کلینیک تغذیه</span></a>
     <nav id="main-nav" aria-label="منوی اصلی"><a href="/about.php" aria-current="page">درباره من</a><a href="/#plans">برنامه‌های غذایی</a><a href="/#equipment">تجهیزات مطب</a><a href="/#articles">مجله تغذیه</a><a href="/#contact">تماس با ما</a></nav>

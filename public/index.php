@@ -8,6 +8,13 @@ $articles = [
     [5,'۹ راه برای تأمین آب بدن و هیدراته ماندن','image-0018.jpg'],
     [4,'باورها و سوالات رایج در مورد تخم مرغ','image-0019.jpg']
 ];
+$reviews = [
+    ['حامد', 'دی ماه', 'وزنم زیاد شده بود و احساس خوبی نداشتم ولی از وقتی به مطب خانم دکتر مراجعه کردم با برنامه رژیمشون توی چهار ماه ۹ کیلو وزن کم کردم؛ نه با برنامه‌های فضایی و عجیب بلکه با برنامه‌ای متناسب با شرایط بدنم. خانم دکتر باعث شدن نه‌تنها از نظر جسمی بلکه از لحاظ روحی احساس بهتری داشته باشم و با حرف‌هاشون بهم انگیزه دادن. همه‌چی عالی بود.'],
+    ['مهیار', 'آبان ماه', 'برخورد پزشک بسیار عالی بود و با دقت کامل وضعیت جسمانی من را بررسی کردند و بر اساس آن با جزئیات دقیق رژیم مورد نیاز را تجویز کردند.'],
+    ['امیرحسین', 'آبان ماه', 'من مشکل اضافه وزن داشتم. از مدتی پیش با ایشون آشنا شدم. در طول این مدت آزمایش‌های متعددی انجام شد و تمام شرایط وزن و سلامت بدن به‌صورت ۱۰ روزه مورد بررسی قرار می‌گرفت. در این مدت ۶ ماهه ۲۰ کیلوگرم کاهش وزن اصولی داشته‌ام؛ بدون افتادگی پوست یا استرچ‌مارک‌های باقی‌مانده. و باز هم برای اصلاح سبک زندگی این ارتباط را ادامه خواهم داد.'],
+    ['امین', 'آبان ماه', 'عالی بودن از هر جهت و با دقت به درخواست مراجعه‌کننده گوش میدن و بهترین راه‌حل رو پیشنهاد میدن.'],
+    ['فرانک', 'مهر ماه', 'بنده بسیار از روش و برخورد ایشان راضی هستم. برای داشتن رژیم مناسب و موفق و ادامه‌دار باید یک متخصص در همه مراحل همراه شما باشد که ایشان مرتب برنامه‌های شما را پیگیر می‌شوند تا نتیجه مطلوب حاصل شود؛ این راز موفقیت یک برنامه مطلوب است.'],
+];
 ?>
 <!doctype html>
 <html lang="fa" dir="rtl">
@@ -15,13 +22,12 @@ $articles = [
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>زی دایت | کلینیک تغذیه زهرا رنجبر</title>
 <meta name="description" content="کلینیک تغذیه زی دایت در رفسنجان، برنامه غذایی شخصی‌سازی شده با زهرا رنجبر">
-<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=5">
-<script src="/js/jalali.js?v=5" defer></script>
-<script src="/js/site.js?v=5" defer></script>
-<link rel="stylesheet" href="/css/brand.css?v=5">
+<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=6">
+<script src="/js/jalali.js?v=6" defer></script>
+<script src="/js/site.js?v=6" defer></script>
+<link rel="stylesheet" href="/css/brand.css?v=6">
 </head>
 <body>
-<div class="utility"><div class="wrap"><span>کلینیک تغذیه زی دایت <b>·</b> رفسنجان</span><a href="tel:09140618916" dir="ltr">0914 061 8916</a></div></div>
 <header><div class="wrap nav">
     <a class="brand" href="/"><img src="/assets/logo.png" alt="ZeeDiet"><span>کلینیک تغذیه</span></a>
     <nav id="main-nav" aria-label="منوی اصلی"><a href="#about">درباره من</a><a href="#plans">برنامه‌های غذایی</a><a href="#equipment">تجهیزات مطب</a><a href="#articles">مجله تغذیه</a><a href="#contact">تماس با ما</a></nav>
@@ -93,6 +99,42 @@ $articles = [
             <div class="equipment-copy"><h3><?= esc($title) ?></h3><p><?= esc($description) ?></p>
             <a class="text-link" href="#reservation">درخواست مشاوره ←</a></div>
         </article>
+    <?php endforeach ?>
+    </div>
+</div></section>
+<section class="section tinted reviews" id="reviews"><div class="wrap reviews-carousel">
+    <div class="reviews-head">
+        <div class="reviews-intro">
+            <div class="eyebrow"><i></i> تجربه مراجعین</div>
+            <h2>نظرات مراجعین زی دایت</h2>
+            <p class="intro">بخشی از تجربه واقعی مراجعینی که مسیر سلامتی و تناسب اندام خود را با کلینیک تغذیه زی دایت همراه بوده‌اند.</p>
+            <div class="carousel-controls">
+                <button class="carousel-btn" type="button" data-dir="prev" aria-label="نظر قبلی"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+                <button class="carousel-btn" type="button" data-dir="next" aria-label="نظر بعدی"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+            </div>
+        </div>
+        <div class="reviews-visual">
+            <img src="/assets/image-0016.png" alt="رضایت و نظرات مراجعین کلینیک زی دایت" loading="lazy">
+        </div>
+    </div>
+    <div class="reviews-track" role="region" aria-label="کاروسل نظرات مراجعین" tabindex="0">
+    <?php foreach ($reviews as $idx => [$author, $month, $text]): ?>
+        <article class="review-card">
+            <div class="review-top">
+                <span class="review-stars" aria-label="۵ ستاره از ۵">★★★★★</span>
+                <span class="review-quote" aria-hidden="true">«</span>
+            </div>
+            <p><?= esc($text) ?></p>
+            <div class="review-meta">
+                <span class="review-avatar" aria-hidden="true"><?= esc(mb_substr($author, 0, 1)) ?></span>
+                <div><strong><?= esc($author) ?></strong><small><?= esc($month) ?></small></div>
+            </div>
+        </article>
+    <?php endforeach ?>
+    </div>
+    <div class="carousel-dots" role="tablist" aria-label="انتخاب نظر">
+    <?php foreach ($reviews as $idx => [$author]): ?>
+        <button class="carousel-dot<?= $idx === 0 ? ' is-active' : '' ?>" type="button" data-index="<?= $idx ?>" aria-label="نظر <?= esc($author) ?>" aria-selected="<?= $idx === 0 ? 'true' : 'false' ?>"></button>
     <?php endforeach ?>
     </div>
 </div></section>

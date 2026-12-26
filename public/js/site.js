@@ -56,6 +56,61 @@
         player?.addEventListener('ended', showCover);
     }
 
+    const carousel = document.querySelector('.reviews-carousel');
+    if (carousel) {
+        const track = carousel.querySelector('.reviews-track');
+        const cards = Array.from(carousel.querySelectorAll('.review-card'));
+        const dots = Array.from(carousel.querySelectorAll('.carousel-dot'));
+        const prevBtn = carousel.querySelector('[data-dir="prev"]');
+        const nextBtn = carousel.querySelector('[data-dir="next"]');
+        let currentIndex = 0;
+
+        const setActiveDot = index => {
+            currentIndex = index;
+            dots.forEach((dot, i) => {
+                const active = i === index;
+                dot.classList.toggle('is-active', active);
+                dot.setAttribute('aria-selected', String(active));
+            });
+        };
+
+        const scrollToIndex = index => {
+            if (!track || !cards.length) return;
+            const target = ((index % cards.length) + cards.length) % cards.length;
+            const card = cards[target];
+            const delta = card.getBoundingClientRect().right - track.getBoundingClientRect().right;
+            track.scrollBy({ left: delta, behavior: 'smooth' });
+            setActiveDot(target);
+        };
+
+        prevBtn?.addEventListener('click', () => scrollToIndex(currentIndex - 1));
+        nextBtn?.addEventListener('click', () => scrollToIndex(currentIndex + 1));
+        dots.forEach((dot, i) => dot.addEventListener('click', () => scrollToIndex(i)));
+
+        let scrollTimer = null;
+        track?.addEventListener('scroll', () => {
+            clearTimeout(scrollTimer);
+            scrollTimer = setTimeout(() => {
+                const trackRight = track.getBoundingClientRect().right;
+                let bestIdx = 0;
+                let bestDist = Infinity;
+                cards.forEach((card, i) => {
+                    const dist = Math.abs(card.getBoundingClientRect().right - trackRight);
+                    if (dist < bestDist) {
+                        bestDist = dist;
+                        bestIdx = i;
+                    }
+                });
+                setActiveDot(bestIdx);
+            }, 80);
+        }, { passive: true });
+
+        track?.addEventListener('keydown', event => {
+            if (event.key === 'ArrowLeft') { event.preventDefault(); scrollToIndex(currentIndex + 1); }
+            if (event.key === 'ArrowRight') { event.preventDefault(); scrollToIndex(currentIndex - 1); }
+        });
+    }
+
     const form = document.getElementById('reservation-form');
     if (!form) return;
     const normalize = value => value.replace(/[۰-۹٠-٩]/g, digit => {
