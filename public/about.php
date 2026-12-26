@@ -29,9 +29,9 @@ $specialties = [
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>درباره من | زهرا رنجبر - کلینیک تغذیه زی دایت</title>
 <meta name="description" content="آشنایی با زهرا رنجبر، کارشناس ارشد تغذیه بالینی و رژیم درمان‌گر (شماره نظام پزشکی ت-۹۱۹۲) در کلینیک تغذیه زی دایت رفسنجان">
-<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=3">
-<script src="/js/site.js?v=3" defer></script>
-<link rel="stylesheet" href="/css/brand.css?v=3">
+<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=4">
+<script src="/js/site.js?v=4" defer></script>
+<link rel="stylesheet" href="/css/brand.css?v=4">
 </head>
 <body>
 <div class="utility"><div class="wrap"><span>کلینیک تغذیه زی دایت <b>·</b> رفسنجان</span><a href="tel:09140618916" dir="ltr">0914 061 8916</a></div></div>
@@ -113,5 +113,5 @@ $specialties = [
     </div>
 </div></section>
 </main>
-<footer class="wrap">زی دایت · کلینیک تغذیه زهرا رنجبر</footer>
+<footer><div class="wrap">زی دایت · کلینیک تغذیه زهرا رنجبر</div></footer>
 </body></html>

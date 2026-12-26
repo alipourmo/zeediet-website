@@ -15,10 +15,10 @@ $articles = [
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>زی دایت | کلینیک تغذیه زهرا رنجبر</title>
 <meta name="description" content="کلینیک تغذیه زی دایت در رفسنجان، برنامه غذایی شخصی‌سازی شده با زهرا رنجبر">
-<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=3">
-<script src="/js/jalali.js?v=3" defer></script>
-<script src="/js/site.js?v=3" defer></script>
-<link rel="stylesheet" href="/css/brand.css?v=3">
+<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=4">
+<script src="/js/jalali.js?v=4" defer></script>
+<script src="/js/site.js?v=4" defer></script>
+<link rel="stylesheet" href="/css/brand.css?v=4">
 </head>
 <body>
 <div class="utility"><div class="wrap"><span>کلینیک تغذیه زی دایت <b>·</b> رفسنجان</span><a href="tel:09140618916" dir="ltr">0914 061 8916</a></div></div>
@@ -95,8 +95,20 @@ $articles = [
 </section>
 <section class="section contact" id="reservation"><div class="wrap contact-grid">
     <div id="contact"><div class="eyebrow"><i></i> ارتباط با زی دایت</div><h2>درخواست رزرو مشاوره</h2>
-    <p>رفسنجان، بلوار طالقانی (سی متری)، روبروی آبشار پسته، مطب زهرا رنجبر</p>
-    <a href="tel:09140618916" dir="ltr">09140618916</a><br><a href="mailto:contact@zeediet.ir">contact@zeediet.ir</a>
+    <ul class="contact-list">
+        <li>
+            <span class="contact-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.7-7-11a7 7 0 1 1 14 0c0 5.3-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <span>رفسنجان، بلوار جمهوری، ابتدای کوچه ۲</span>
+        </li>
+        <li>
+            <span class="contact-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+            <a href="tel:09140618916" dir="ltr">0914 061 8916</a>
+        </li>
+        <li>
+            <span class="contact-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+            <a href="https://instagram.com/zeediet.ir/" target="_blank" rel="noopener noreferrer" dir="ltr">@zeediet.ir</a>
+        </li>
+    </ul>
     <div class="map-frame">
         <iframe title="map-iframe"
             src="https://neshan.org/maps/iframe/places/e68bc68202945e84f478581d99880293#c30.396-55.989-18z-0p/30.396134735871666/55.9882634983862"
@@ -122,5 +134,5 @@ $articles = [
     </form>
 </div></section>
 </main>
-<footer class="wrap">زی دایت · کلینیک تغذیه زهرا رنجبر</footer>
+<footer><div class="wrap">زی دایت · کلینیک تغذیه زهرا رنجبر</div></footer>
 </body></html>
