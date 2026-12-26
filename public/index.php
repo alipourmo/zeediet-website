@@ -91,11 +91,7 @@ $reviews = [
         </article>
     </div>
     <div class="plans-cta-bar">
-        <p>با ۱۰ برنامه غذایی تخصصی و مراحل تنظیم رژیم اختصاصی در زی دایت آشنا شوید.</p>
-        <div class="plans-cta-actions">
-            <a class="button" href="/plans.php"><?= zee_icon('utensils', 19) ?><span>مشاهده همه برنامه‌های غذایی</span></a>
-            <a class="text-link" href="#reservation"><?= zee_icon('calendar', 18) ?><span>درخواست مشاوره برای انتخاب رژیم</span></a>
-        </div>
+        <a class="button" href="/plans.php"><?= zee_icon('utensils', 19) ?><span>مشاهده همه برنامه‌های غذایی</span></a>
     </div>
 </div></section>
 <section class="section equipment" id="equipment"><div class="wrap">
@@ -116,7 +112,6 @@ $reviews = [
         </article>
     <?php endforeach ?>
     </div>
-    <p class="section-links"><a class="text-link" href="/equipment.php"><?= zee_icon('device', 18) ?><span>مشاهده صفحه کامل تجهیزات مطب</span></a></p>
 </div></section>
 <section class="section tinted reviews" id="reviews"><div class="wrap reviews-carousel">
     <div class="reviews-head">

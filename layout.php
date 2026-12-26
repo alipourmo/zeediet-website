@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-const ASSET_VER = '9';
+const ASSET_VER = '10';
 
 /**
  * Render a Thumbprint-inspired duotone rounded-line SVG icon styled via
@@ -51,7 +51,7 @@ function render_header(string $active = ''): void
     }
     echo "</nav>\n";
     echo '    <div class="nav-actions">'."\n";
-    echo '        <a class="button" href="'.esc($reserveHref).'">'.zee_icon('calendar', 18).'<span>رزرو وقت مشاوره</span></a>'."\n";
+    echo '        <a class="button header-reserve" href="'.esc($reserveHref).'">'.zee_icon('calendar', 18).'<span>رزرو وقت مشاوره</span></a>'."\n";
     echo '        <button class="menu-toggle" type="button" aria-label="منو" aria-expanded="false" aria-controls="main-nav" hidden><svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6l-12 12"/></svg></button>'."\n";
     echo "    </div>\n";
     echo "</div></header>\n";

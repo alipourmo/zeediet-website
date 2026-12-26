@@ -1,5 +1,13 @@
 (() => {
     'use strict';
+    const siteHeader = document.querySelector('header');
+    if (siteHeader) {
+        const updateSticky = () => {
+            siteHeader.classList.toggle('is-sticky', window.scrollY > 120);
+        };
+        updateSticky();
+        window.addEventListener('scroll', updateSticky, { passive: true });
+    }
     const toggle = document.querySelector('.menu-toggle');
     const nav = document.getElementById('main-nav');
     if (toggle && nav) {
