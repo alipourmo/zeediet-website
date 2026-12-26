@@ -15,10 +15,10 @@ $articles = [
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>زی دایت | کلینیک تغذیه زهرا رنجبر</title>
 <meta name="description" content="کلینیک تغذیه زی دایت در رفسنجان، برنامه غذایی شخصی‌سازی شده با زهرا رنجبر">
-<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=2">
-<script src="/js/jalali.js?v=2" defer></script>
-<script src="/js/site.js?v=2" defer></script>
-<link rel="stylesheet" href="/css/brand.css?v=2">
+<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=3">
+<script src="/js/jalali.js?v=3" defer></script>
+<script src="/js/site.js?v=3" defer></script>
+<link rel="stylesheet" href="/css/brand.css?v=3">
 </head>
 <body>
 <div class="utility"><div class="wrap"><span>کلینیک تغذیه زی دایت <b>·</b> رفسنجان</span><a href="tel:09140618916" dir="ltr">0914 061 8916</a></div></div>
@@ -35,7 +35,7 @@ $articles = [
     <div class="hero-copy"><div class="eyebrow"><i></i> کلینیک تخصصی تغذیه زی دایت</div>
     <h1>زی دایت، برای<br><em>زیبا زیستن</em></h1>
     <p>تغذیه‌ای متناسب با شما. با برنامه غذایی شخصی‌سازی شده و همراهی زهرا رنجبر، مسیر سلامتی را آغاز کنید.</p>
-    <div class="actions"><a class="button" href="#reservation">رزرو وقت مشاوره <span>↖</span></a><a class="text-link" href="#plans">برنامه‌های غذایی ←</a></div>
+    <div class="actions"><a class="button" href="#reservation">رزرو وقت مشاوره <span>↖</span></a><a class="text-link" href="/about.php">درباره من ←</a></div>
     </div>
     <div class="portrait-area">
         <div class="portrait"><img src="/assets/extra-0008.png" alt="زهرا رنجبر، کارشناس ارشد تغذیه بالینی"></div>
