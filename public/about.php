@@ -42,7 +42,7 @@ $specialties = [
         <div class="eyebrow"><i></i> درباره من · شماره نظام پزشکی ت-۹۱۹۲</div>
         <h1>من <em>زهرا رنجبر</em> هستم!</h1>
         <p>کارشناس ارشد تغذیه بالینی و رژیم درمان‌گر (RD). در کلینیک تغذیه زی دایت کنار شما هستم تا سبک زندگی سالم و پایدار را بر اساس برنامه‌های غذایی شخصی‌سازی‌شده خودتان تجربه کنید.</p>
-        <div class="actions"><a class="button" href="/#reservation">رزرو وقت مشاوره <span>↖</span></a><a class="text-link" href="/">بازگشت به صفحه اصلی ←</a></div>
+        <div class="actions"><a class="button" href="/#reservation"><?= zee_icon('calendar', 19) ?><span>رزرو وقت مشاوره</span></a><a class="text-link" href="/"><?= zee_icon('home', 18) ?><span>بازگشت به صفحه اصلی</span></a></div>
     </div>
     <div class="portrait-area">
         <div class="portrait"><img src="/assets/extra-0008.png" alt="زهرا رنجبر، کارشناس ارشد تغذیه بالینی"></div>
@@ -91,7 +91,7 @@ $specialties = [
         <span class="specialty-tag"><?= esc($item) ?></span>
     <?php endforeach ?>
     </div>
-    <p class="about-links"><a class="text-link" href="/plans.php">مشاهده برنامه‌های غذایی ←</a><a class="text-link" href="/equipment.php">آشنایی با تجهیزات مطب ←</a></p>
+    <p class="about-links"><a class="text-link" href="/plans.php"><?= zee_icon('utensils', 18) ?><span>مشاهده برنامه‌های غذایی</span></a><a class="text-link" href="/equipment.php"><?= zee_icon('device', 18) ?><span>آشنایی با تجهیزات مطب</span></a></p>
 </section>
 <section class="section contact"><div class="wrap about-cta">
     <div>
@@ -101,8 +101,8 @@ $specialties = [
         <p class="about-signature"><strong>زهرا رنجبر</strong> · رژیم درمان‌گر و کارشناس ارشد تغذیه بالینی · شماره نظام پزشکی ت-۹۱۹۲</p>
     </div>
     <div class="about-cta-actions">
-        <a class="button" href="/#reservation">رزرو وقت مشاوره ↖</a>
-        <a class="text-link" href="tel:09140618916" dir="ltr">0914 061 8916</a>
+        <a class="button" href="/#reservation"><?= zee_icon('calendar', 19) ?><span>رزرو وقت مشاوره</span></a>
+        <a class="text-link" href="tel:09140618916" dir="ltr"><?= zee_icon('phone', 18) ?><span>0914 061 8916</span></a>
     </div>
 </div></section>
 </main>

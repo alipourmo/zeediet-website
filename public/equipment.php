@@ -64,7 +64,7 @@ $faqs = [
     <div class="eyebrow"><i></i> امکانات کلینیک زی دایت · رفسنجان</div>
     <h1>دستگاه‌های لاغری و <em>تجهیزات مطب</em></h1>
     <p class="intro">در زی دایت، دستگاه‌های لاغری در کنار آنالیز ترکیب بدن و برنامه غذایی اختصاصی به کار گرفته می‌شوند. انتخاب هر خدمت پس از مشاوره و بررسی شرایط فردی شما انجام می‌شود.</p>
-    <div class="actions"><a class="button" href="/#reservation">رزرو وقت مشاوره <span>↖</span></a><a class="text-link" href="#devices-list">مشاهده تجهیزات ←</a></div>
+    <div class="actions"><a class="button" href="/#reservation"><?= zee_icon('calendar', 19) ?><span>رزرو وقت مشاوره</span></a><a class="text-link" href="#devices-list"><?= zee_icon('device', 18) ?><span>مشاهده تجهیزات</span></a></div>
 </div></section>
 <section class="wrap section" id="devices-list">
     <div class="eyebrow"><i></i> معرفی تجهیزات</div>
@@ -83,7 +83,7 @@ $faqs = [
                     <li><?= esc($pt) ?></li>
                 <?php endforeach ?>
                 </ul>
-                <a class="text-link" href="/#reservation">درخواست مشاوره برای این دستگاه ←</a>
+                <a class="text-link" href="/#reservation"><?= zee_icon('calendar', 17) ?><span>درخواست مشاوره برای این دستگاه</span></a>
             </div>
         </article>
     <?php endforeach ?>
@@ -121,8 +121,8 @@ $faqs = [
         <p>تمامی پروتکل‌های دستگاهی و برنامه‌های غذایی در کلینیک زی دایت رفسنجان زیر نظر زهرا رنجبر تنظیم می‌شوند.</p>
     </div>
     <div class="about-cta-actions">
-        <a class="button" href="/#reservation">رزرو وقت مشاوره ↖</a>
-        <a class="text-link" href="/plans.php">مشاهده برنامه‌های غذایی ←</a>
+        <a class="button" href="/#reservation"><?= zee_icon('calendar', 19) ?><span>رزرو وقت مشاوره</span></a>
+        <a class="text-link" href="/plans.php"><?= zee_icon('utensils', 18) ?><span>مشاهده برنامه‌های غذایی</span></a>
     </div>
 </div></section>
 </main>

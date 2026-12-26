@@ -39,7 +39,7 @@ $diets = [
     <div class="eyebrow"><i></i> خدمات تغذیه و رژیم‌درمانی</div>
     <h1>رژیم اختصاصی، متناسب با <em>بدن و شرایط شما</em></h1>
     <p class="intro">از لاغری و افزایش وزن تا رژیم‌های درمانی بیماری‌ها، بارداری، ورزشکاران و کودکان؛ هر برنامه غذایی در زی دایت بر اساس آنالیز بدن، سبک زندگی و هدف واقعی شما زیر نظر زهرا رنجبر طراحی می‌شود.</p>
-    <div class="actions"><a class="button" href="/#reservation">رزرو وقت مشاوره <span>↖</span></a><a class="text-link" href="#diets-list">مشاهده فهرست رژیم‌ها ←</a></div>
+    <div class="actions"><a class="button" href="/#reservation"><?= zee_icon('calendar', 19) ?><span>رزرو وقت مشاوره</span></a><a class="text-link" href="#diets-list"><?= zee_icon('utensils', 18) ?><span>مشاهده فهرست رژیم‌ها</span></a></div>
 </div></section>
 <section class="wrap section">
     <div class="eyebrow"><i></i> مسیر دریافت برنامه</div>
@@ -67,7 +67,7 @@ $diets = [
                 <h3><?= esc($title) ?></h3>
             </div>
             <p><?= esc($desc) ?></p>
-            <a class="text-link" href="/#reservation">درخواست مشاوره برای این برنامه ←</a>
+            <a class="text-link" href="/#reservation"><?= zee_icon('calendar', 17) ?><span>درخواست مشاوره برای این برنامه</span></a>
         </article>
     <?php endforeach ?>
     </div>
@@ -79,8 +79,8 @@ $diets = [
         <p>پس از مشاوره فردی و بررسی ترکیب بدن، بهترین و قابل‌اجراترین برنامه غذایی متناسب با شرایط شما طراحی می‌شود.</p>
     </div>
     <div class="about-cta-actions">
-        <a class="button" href="/#reservation">رزرو وقت مشاوره ↖</a>
-        <a class="text-link" href="/equipment.php">آشنایی با دستگاه‌های لاغری ←</a>
+        <a class="button" href="/#reservation"><?= zee_icon('calendar', 19) ?><span>رزرو وقت مشاوره</span></a>
+        <a class="text-link" href="/equipment.php"><?= zee_icon('device', 18) ?><span>آشنایی با دستگاه‌های لاغری</span></a>
     </div>
 </div></section>
 </main>

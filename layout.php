@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-const ASSET_VER = '8';
+const ASSET_VER = '9';
 
 /**
  * Render a Thumbprint-inspired duotone rounded-line SVG icon styled via
@@ -22,6 +22,8 @@ function zee_icon(string $name, int $size = 20, string $class = 'tp-icon'): stri
         'calendar' => '<path class="tp-duo" d="M3.8 8.2A2.4 2.4 0 0 1 6.2 5.8h11.6a2.4 2.4 0 0 1 2.4 2.4v2.3H3.8V8.2Z"/><rect x="3.8" y="5.5" width="16.4" height="14.7" rx="2.8"/><path d="M8.2 3.5v3.6M15.8 3.5v3.6M3.8 10.5h16.4M8.5 14.8h2.5"/>',
         'clock' => '<circle class="tp-duo" cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v4.8l3.2 2"/>',
         'badge' => '<circle class="tp-duo" cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="8.5"/><path d="M8.5 12.3l2.3 2.3 4.8-5"/>',
+        'home' => '<path class="tp-duo" d="M5 11.2 12 5.2l7 6v7.3a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7.3Z"/><path d="M3.8 11.4 12 4.5l8.2 6.9M5.8 10.5v8a2 2 0 0 0 2 2h8.4a2 2 0 0 0 2-2v-8"/><path d="M10 20.5v-5.2a2 2 0 0 1 4 0v5.2"/>',
+        'sparkles' => '<path class="tp-duo" d="M11 3.8c.5 3.6 2.1 5.2 5.7 5.7-3.6.5-5.2 2.1-5.7 5.7-.5-3.6-2.1-5.2-5.7-5.7 3.6-.5 5.2-2.1 5.7-5.7Z"/><path d="M11 3.8c.5 3.6 2.1 5.2 5.7 5.7-3.6.5-5.2 2.1-5.7 5.7-.5-3.6-2.1-5.2-5.7-5.7 3.6-.5 5.2-2.1 5.7-5.7Z"/><path d="M18.2 14.5c.3 1.8 1 2.5 2.8 2.8-1.8.3-2.5 1-2.8 2.8-.3-1.8-1-2.5-2.8-2.8 1.8-.3 2.5-1 2.8-2.8Z"/>',
     ];
     $body = $shapes[$name] ?? '';
     return '<svg class="'.esc($class).'" width="'.$size.'" height="'.$size.'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'.$body.'</svg>';
@@ -49,7 +51,7 @@ function render_header(string $active = ''): void
     }
     echo "</nav>\n";
     echo '    <div class="nav-actions">'."\n";
-    echo '        <a class="button" href="'.esc($reserveHref).'">رزرو وقت مشاوره ↖</a>'."\n";
+    echo '        <a class="button" href="'.esc($reserveHref).'">'.zee_icon('calendar', 18).'<span>رزرو وقت مشاوره</span></a>'."\n";
     echo '        <button class="menu-toggle" type="button" aria-label="منو" aria-expanded="false" aria-controls="main-nav" hidden><svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6l-12 12"/></svg></button>'."\n";
     echo "    </div>\n";
     echo "</div></header>\n";

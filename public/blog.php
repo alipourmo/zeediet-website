@@ -61,7 +61,7 @@ $posts = [
                 </div>
                 <h2><a href="/article.php?id=<?= $id ?>"><?= esc($title) ?></a></h2>
                 <p><?= esc($excerpt) ?></p>
-                <a class="text-link" href="/article.php?id=<?= $id ?>">مطالعه کامل مطلب ←</a>
+                <a class="text-link" href="/article.php?id=<?= $id ?>"><?= zee_icon('book', 17) ?><span>مطالعه کامل مطلب</span></a>
             </div>
         </article>
     <?php endforeach ?>
@@ -74,8 +74,8 @@ $posts = [
         <p>برای دریافت مشاوره فردی و برنامه غذایی متناسب با شرایط خود، وقت مشاوره رزرو کنید.</p>
     </div>
     <div class="about-cta-actions">
-        <a class="button" href="/#reservation">رزرو وقت مشاوره ↖</a>
-        <a class="text-link" href="/plans.php">مشاهده برنامه‌های غذایی ←</a>
+        <a class="button" href="/#reservation"><?= zee_icon('calendar', 19) ?><span>رزرو وقت مشاوره</span></a>
+        <a class="text-link" href="/plans.php"><?= zee_icon('utensils', 18) ?><span>مشاهده برنامه‌های غذایی</span></a>
     </div>
 </div></section>
 </main>

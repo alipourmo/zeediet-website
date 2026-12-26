@@ -25,6 +25,6 @@ if ($content) {
 <!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title><?= esc($page['title']) ?></title><link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=<?= ASSET_VER ?>"><script src="/js/site.js?v=<?= ASSET_VER ?>" defer></script><link rel="stylesheet" href="/css/brand.css?v=<?= ASSET_VER ?>"></head>
 <body>
 <?php render_header('blog'); ?>
-<main class="wrap section"><a class="text-link" href="/blog.php">بازگشت به مجله تغذیه ←</a><h1><?= esc($page['title']) ?></h1><div class="article-body"><?php foreach ($body as $paragraph): ?><p><?= esc($paragraph) ?></p><?php endforeach ?></div></main>
+<main class="wrap section"><a class="text-link" href="/blog.php"><?= zee_icon('book', 18) ?><span>بازگشت به مجله تغذیه</span></a><h1><?= esc($page['title']) ?></h1><div class="article-body"><?php foreach ($body as $paragraph): ?><p><?= esc($paragraph) ?></p><?php endforeach ?></div></main>
 <?php render_footer(); ?>
 </body></html>

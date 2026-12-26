@@ -142,12 +142,14 @@
         }
         message.hidden = true;
         const button = form.querySelector('button[type="submit"]');
+        const label = button.querySelector('.btn-label') || button;
         button.disabled = true;
-        button.textContent = 'در حال ثبت درخواست…';
+        label.textContent = 'در حال ثبت درخواست…';
     });
     window.addEventListener('pageshow', () => {
         const button = form.querySelector('button[type="submit"]');
+        const label = button.querySelector('.btn-label') || button;
         button.disabled = false;
-        button.textContent = 'ثبت درخواست رزرو ←';
+        label.textContent = 'ثبت درخواست رزرو';
     });
 })();

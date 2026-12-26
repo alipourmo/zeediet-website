@@ -3,7 +3,6 @@ require __DIR__.'/../bootstrap.php';
 require __DIR__.'/../layout.php';
 $success = !empty($_SESSION['success']); $error = !empty($_SESSION['error']);
 unset($_SESSION['success'], $_SESSION['error']);
-$plans = ['رژیم لاغری','رژیم افزایش وزن','اختلالات تغذیه','رژیم بیماری‌ها','کودک و نوجوان','رژیم ورزشکاری','قبل و پس از جراحی','تغذیه لوله‌ای و وریدی','رژیم کتوژنیک'];
 $articles = [
     [3,'شاخص توده بدنی یا BMI به چه معناست؟','image-0017.png'],
     [5,'۹ راه برای تأمین آب بدن و هیدراته ماندن','image-0018.jpg'],
@@ -35,7 +34,7 @@ $reviews = [
     <div class="hero-copy"><div class="eyebrow"><i></i> کلینیک تخصصی تغذیه زی دایت</div>
     <h1>زی دایت، برای<br><em>زیبا زیستن</em></h1>
     <p>تغذیه‌ای متناسب با شما. با برنامه غذایی شخصی‌سازی شده و همراهی زهرا رنجبر، مسیر سلامتی را آغاز کنید.</p>
-    <div class="actions"><a class="button" href="#reservation">رزرو وقت مشاوره <span>↖</span></a><a class="text-link" href="/about.php">درباره من ←</a></div>
+    <div class="actions"><a class="button" href="#reservation"><?= zee_icon('calendar', 19) ?><span>رزرو وقت مشاوره</span></a><a class="text-link" href="/about.php"><?= zee_icon('user', 18) ?><span>درباره من</span></a></div>
     </div>
     <div class="portrait-area">
         <div class="portrait hero-video">
@@ -71,11 +70,33 @@ $reviews = [
     </div>
 </section>
 <section class="section tinted" id="plans"><div class="wrap">
-    <div class="eyebrow"><i></i> خدمات زی دایت</div><h2>برنامه‌های غذایی</h2><p>رژیم‌های متناسب با نیازهای متفاوت شما</p>
-    <div class="plan-grid"><?php foreach ($plans as $index => $plan): ?>
-    <div class="plan"><span class="plan-number"><?= sprintf('%02d', $index+1) ?></span><strong><?= esc($plan) ?></strong></div>
-    <?php endforeach ?></div>
-    <p class="section-links"><a class="text-link" href="/plans.php">مشاهده جزئیات برنامه‌های غذایی ←</a><a class="text-link" href="#reservation">درخواست مشاوره برای انتخاب رژیم ←</a></p>
+    <div class="eyebrow"><i></i> خدمات زی دایت</div>
+    <h2>هر بدن، داستان و نیاز تغذیه‌ای منحصربه‌فرد خود را دارد</h2>
+    <p class="intro plans-lead">در کلینیک تغذیه زی دایت هیچ نسخه از پیش آماده‌ای وجود ندارد. چه به‌دنبال رسیدن به وزن ایده‌آل باشید، چه کنترل یک شرایط پزشکی خاص را در پیش داشته باشید و چه در یکی از دوران‌های حساس زندگی قرار گرفته باشید، برنامه غذایی شما با تکیه بر دانش تغذیه بالینی، آزمایش‌ها و غذاهای سفره روزمره‌تان طراحی می‌شود.</p>
+    <div class="plans-narrative-grid">
+        <article class="narrative-card">
+            <span class="symbol"><?= zee_icon('heart-pulse', 24) ?></span>
+            <h3>تناسب اندام و انرژی پایدار</h3>
+            <p>مسیر کاهش وزن، افزایش وزن سالم، تثبیت وزن یا تغذیه ورزشی نباید با گرسنگی و محدودیت‌های طاقت‌فرسا همراه باشد. برنامه شما به‌گونه‌ای تنظیم می‌شود که هم به هدف بدنی خود برسید و هم این نتیجه را در زندگی واقعی حفظ کنید.</p>
+        </article>
+        <article class="narrative-card">
+            <span class="symbol"><?= zee_icon('flask', 24) ?></span>
+            <h3>تغذیه درمانی در شرایط پزشکی</h3>
+            <p>شرایطی مانند کبد چرب، دیابت، تخمدان پلی‌کیستیک، اختلالات تیروئید و چربی خون به مداخله دقیق و علمی تغذیه نیاز دارند. رژیم درمانی شما همگام با آزمایش‌ها، داروها و روند درمان پزشک معالجتان تنظیم می‌شود.</p>
+        </article>
+        <article class="narrative-card">
+            <span class="symbol"><?= zee_icon('sparkles', 24) ?></span>
+            <h3>همراهی در تمام دوران‌های زندگی</h3>
+            <p>از پایه‌گذاری عادت‌های سالم در کودکی و رشد نوجوانان تا تغذیه دقیق دوران بارداری، شیردهی و حفظ توان و نشاط در سالمندی؛ در هر فصل از زندگی با رویکردی تخصصی و دلسوزانه کنار شما و خانواده‌تان هستیم.</p>
+        </article>
+    </div>
+    <div class="plans-cta-bar">
+        <p>با ۱۰ برنامه غذایی تخصصی و مراحل تنظیم رژیم اختصاصی در زی دایت آشنا شوید.</p>
+        <div class="plans-cta-actions">
+            <a class="button" href="/plans.php"><?= zee_icon('utensils', 19) ?><span>مشاهده همه برنامه‌های غذایی</span></a>
+            <a class="text-link" href="#reservation"><?= zee_icon('calendar', 18) ?><span>درخواست مشاوره برای انتخاب رژیم</span></a>
+        </div>
+    </div>
 </div></section>
 <section class="section equipment" id="equipment"><div class="wrap">
     <div class="eyebrow"><i></i> امکانات کلینیک</div>
@@ -91,11 +112,11 @@ $reviews = [
         <article class="equipment-card">
             <img src="/assets/<?= esc($image) ?>" alt="<?= esc($title) ?>" loading="lazy">
             <div class="equipment-copy"><h3><?= esc($title) ?></h3><p><?= esc($description) ?></p>
-            <a class="text-link" href="/equipment.php">جزئیات بیشتر ←</a></div>
+            <a class="text-link" href="/equipment.php"><?= zee_icon('device', 17) ?><span>جزئیات بیشتر</span></a></div>
         </article>
     <?php endforeach ?>
     </div>
-    <p class="section-links"><a class="text-link" href="/equipment.php">مشاهده صفحه کامل تجهیزات مطب ←</a></p>
+    <p class="section-links"><a class="text-link" href="/equipment.php"><?= zee_icon('device', 18) ?><span>مشاهده صفحه کامل تجهیزات مطب</span></a></p>
 </div></section>
 <section class="section tinted reviews" id="reviews"><div class="wrap reviews-carousel">
     <div class="reviews-head">
@@ -136,10 +157,10 @@ $reviews = [
 <section class="wrap section" id="articles">
     <div class="section-head">
         <div><div class="eyebrow"><i></i> دانستنی‌ها</div><h2>مجله تغذیه</h2></div>
-        <a class="text-link" href="/blog.php">مشاهده همه مقالات ←</a>
+        <a class="text-link" href="/blog.php"><?= zee_icon('book', 18) ?><span>مشاهده همه مقالات</span></a>
     </div>
     <div class="article-grid"><?php foreach ($articles as [$id,$title,$img]): ?>
-    <a class="article" href="/article.php?id=<?= $id ?>"><img src="/assets/<?= $img ?>" alt="" loading="lazy"><strong><?= esc($title) ?></strong><small>مطالعه مطلب ←</small></a>
+    <a class="article" href="/article.php?id=<?= $id ?>"><img src="/assets/<?= $img ?>" alt="" loading="lazy"><strong><?= esc($title) ?></strong><small class="article-more"><?= zee_icon('book', 16) ?><span>مطالعه مطلب</span></small></a>
     <?php endforeach ?></div>
 </section>
 <section class="section contact" id="reservation"><div class="wrap contact-grid">
@@ -179,7 +200,7 @@ $reviews = [
     <div id="time-panel" class="picker-panel time-panel" role="dialog" aria-label="انتخاب ساعت" hidden></div></div>
     </div>
     <p id="form-message" role="alert" hidden></p>
-    <button class="button" type="submit">ثبت درخواست رزرو ←</button>
+    <button class="button" type="submit"><?= zee_icon('badge', 19) ?><span class="btn-label">ثبت درخواست رزرو</span></button>
     </form>
 </div></section>
 </main>
