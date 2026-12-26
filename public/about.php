@@ -1,5 +1,6 @@
 <?php
 require __DIR__.'/../bootstrap.php';
+require __DIR__.'/../layout.php';
 $hospitals = [
     ['۰۱', 'بیمارستان نمازی شیراز', 'تجربه بالینی تغذیه و رژیم‌درمانی بیماران بستری و سرپایی'],
     ['۰۲', 'بیمارستان سعدی', 'ارزیابی تغذیه‌ای و تنظیم برنامه غذایی متناسب با شرایط بالینی'],
@@ -29,19 +30,12 @@ $specialties = [
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>درباره من | زهرا رنجبر - کلینیک تغذیه زی دایت</title>
 <meta name="description" content="آشنایی با زهرا رنجبر، کارشناس ارشد تغذیه بالینی و رژیم درمان‌گر (شماره نظام پزشکی ت-۹۱۹۲) در کلینیک تغذیه زی دایت رفسنجان">
-<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=6">
-<script src="/js/site.js?v=6" defer></script>
-<link rel="stylesheet" href="/css/brand.css?v=6">
+<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=<?= ASSET_VER ?>">
+<script src="/js/site.js?v=<?= ASSET_VER ?>" defer></script>
+<link rel="stylesheet" href="/css/brand.css?v=<?= ASSET_VER ?>">
 </head>
 <body>
-<header><div class="wrap nav">
-    <a class="brand" href="/"><img src="/assets/logo.png" alt="ZeeDiet"><span>کلینیک تغذیه</span></a>
-    <nav id="main-nav" aria-label="منوی اصلی"><a href="/about.php" aria-current="page">درباره من</a><a href="/#plans">برنامه‌های غذایی</a><a href="/#equipment">تجهیزات مطب</a><a href="/#articles">مجله تغذیه</a><a href="/#contact">تماس با ما</a></nav>
-    <div class="nav-actions">
-        <a class="button" href="/#reservation">رزرو وقت مشاوره ↖</a>
-        <button class="menu-toggle" type="button" aria-label="منو" aria-expanded="false" aria-controls="main-nav" hidden><svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6l-12 12"/></svg></button>
-    </div>
-</div></header>
+<?php render_header('about'); ?>
 <main>
 <section class="hero about-hero"><div class="wrap hero-grid">
     <div class="hero-copy">
@@ -97,7 +91,7 @@ $specialties = [
         <span class="specialty-tag"><?= esc($item) ?></span>
     <?php endforeach ?>
     </div>
-    <p class="about-links"><a class="text-link" href="/#plans">مشاهده برنامه‌های غذایی ←</a><a class="text-link" href="/#equipment">آشنایی با تجهیزات مطب ←</a></p>
+    <p class="about-links"><a class="text-link" href="/plans.php">مشاهده برنامه‌های غذایی ←</a><a class="text-link" href="/equipment.php">آشنایی با تجهیزات مطب ←</a></p>
 </section>
 <section class="section contact"><div class="wrap about-cta">
     <div>
@@ -112,5 +106,5 @@ $specialties = [
     </div>
 </div></section>
 </main>
-<footer><div class="wrap">زی دایت · کلینیک تغذیه زهرا رنجبر</div></footer>
+<?php render_footer(); ?>
 </body></html>

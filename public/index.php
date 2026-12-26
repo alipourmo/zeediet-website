@@ -1,5 +1,6 @@
 <?php
 require __DIR__.'/../bootstrap.php';
+require __DIR__.'/../layout.php';
 $success = !empty($_SESSION['success']); $error = !empty($_SESSION['error']);
 unset($_SESSION['success'], $_SESSION['error']);
 $plans = ['رژیم لاغری','رژیم افزایش وزن','اختلالات تغذیه','رژیم بیماری‌ها','کودک و نوجوان','رژیم ورزشکاری','قبل و پس از جراحی','تغذیه لوله‌ای و وریدی','رژیم کتوژنیک'];
@@ -22,20 +23,13 @@ $reviews = [
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>زی دایت | کلینیک تغذیه زهرا رنجبر</title>
 <meta name="description" content="کلینیک تغذیه زی دایت در رفسنجان، برنامه غذایی شخصی‌سازی شده با زهرا رنجبر">
-<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=6">
-<script src="/js/jalali.js?v=6" defer></script>
-<script src="/js/site.js?v=6" defer></script>
-<link rel="stylesheet" href="/css/brand.css?v=6">
+<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=<?= ASSET_VER ?>">
+<script src="/js/jalali.js?v=<?= ASSET_VER ?>" defer></script>
+<script src="/js/site.js?v=<?= ASSET_VER ?>" defer></script>
+<link rel="stylesheet" href="/css/brand.css?v=<?= ASSET_VER ?>">
 </head>
 <body>
-<header><div class="wrap nav">
-    <a class="brand" href="/"><img src="/assets/logo.png" alt="ZeeDiet"><span>کلینیک تغذیه</span></a>
-    <nav id="main-nav" aria-label="منوی اصلی"><a href="#about">درباره من</a><a href="#plans">برنامه‌های غذایی</a><a href="#equipment">تجهیزات مطب</a><a href="#articles">مجله تغذیه</a><a href="#contact">تماس با ما</a></nav>
-    <div class="nav-actions">
-        <a class="button" href="#reservation">رزرو وقت مشاوره ↖</a>
-        <button class="menu-toggle" type="button" aria-label="منو" aria-expanded="false" aria-controls="main-nav" hidden><svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6l-12 12"/></svg></button>
-    </div>
-</div></header>
+<?php render_header('home'); ?>
 <main>
 <section class="hero"><div class="wrap hero-grid">
     <div class="hero-copy"><div class="eyebrow"><i></i> کلینیک تخصصی تغذیه زی دایت</div>
@@ -81,7 +75,7 @@ $reviews = [
     <div class="plan-grid"><?php foreach ($plans as $index => $plan): ?>
     <div class="plan"><span class="plan-number"><?= sprintf('%02d', $index+1) ?></span><strong><?= esc($plan) ?></strong></div>
     <?php endforeach ?></div>
-    <p><a class="text-link" href="#reservation">برای انتخاب برنامه مناسب، درخواست مشاوره دهید ←</a></p>
+    <p class="section-links"><a class="text-link" href="/plans.php">مشاهده جزئیات برنامه‌های غذایی ←</a><a class="text-link" href="#reservation">درخواست مشاوره برای انتخاب رژیم ←</a></p>
 </div></section>
 <section class="section equipment" id="equipment"><div class="wrap">
     <div class="eyebrow"><i></i> امکانات کلینیک</div>
@@ -97,24 +91,25 @@ $reviews = [
         <article class="equipment-card">
             <img src="/assets/<?= esc($image) ?>" alt="<?= esc($title) ?>" loading="lazy">
             <div class="equipment-copy"><h3><?= esc($title) ?></h3><p><?= esc($description) ?></p>
-            <a class="text-link" href="#reservation">درخواست مشاوره ←</a></div>
+            <a class="text-link" href="/equipment.php">جزئیات بیشتر ←</a></div>
         </article>
     <?php endforeach ?>
     </div>
+    <p class="section-links"><a class="text-link" href="/equipment.php">مشاهده صفحه کامل تجهیزات مطب ←</a></p>
 </div></section>
 <section class="section tinted reviews" id="reviews"><div class="wrap reviews-carousel">
     <div class="reviews-head">
-        <div class="reviews-intro">
+        <div class="reviews-copy">
             <div class="eyebrow"><i></i> تجربه مراجعین</div>
             <h2>نظرات مراجعین زی دایت</h2>
             <p class="intro">بخشی از تجربه واقعی مراجعینی که مسیر سلامتی و تناسب اندام خود را با کلینیک تغذیه زی دایت همراه بوده‌اند.</p>
-            <div class="carousel-controls">
-                <button class="carousel-btn" type="button" data-dir="prev" aria-label="نظر قبلی"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
-                <button class="carousel-btn" type="button" data-dir="next" aria-label="نظر بعدی"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-            </div>
         </div>
         <div class="reviews-visual">
             <img src="/assets/image-0016.png" alt="رضایت و نظرات مراجعین کلینیک زی دایت" loading="lazy">
+        </div>
+        <div class="carousel-controls">
+            <button class="carousel-btn" type="button" data-dir="prev" aria-label="نظر قبلی"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+            <button class="carousel-btn" type="button" data-dir="next" aria-label="نظر بعدی"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
         </div>
     </div>
     <div class="reviews-track" role="region" aria-label="کاروسل نظرات مراجعین" tabindex="0">
@@ -139,7 +134,10 @@ $reviews = [
     </div>
 </div></section>
 <section class="wrap section" id="articles">
-    <div class="eyebrow"><i></i> دانستنی‌ها</div><h2>مجله تغذیه</h2>
+    <div class="section-head">
+        <div><div class="eyebrow"><i></i> دانستنی‌ها</div><h2>مجله تغذیه</h2></div>
+        <a class="text-link" href="/blog.php">مشاهده همه مقالات ←</a>
+    </div>
     <div class="article-grid"><?php foreach ($articles as [$id,$title,$img]): ?>
     <a class="article" href="/article.php?id=<?= $id ?>"><img src="/assets/<?= $img ?>" alt="" loading="lazy"><strong><?= esc($title) ?></strong><small>مطالعه مطلب ←</small></a>
     <?php endforeach ?></div>
@@ -185,5 +183,5 @@ $reviews = [
     </form>
 </div></section>
 </main>
-<footer><div class="wrap">زی دایت · کلینیک تغذیه زهرا رنجبر</div></footer>
+<?php render_footer(); ?>
 </body></html>
