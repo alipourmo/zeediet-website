@@ -96,9 +96,9 @@ $articles = [
     <p>رفسنجان، بلوار طالقانی (سی متری)، روبروی آبشار پسته، مطب زهرا رنجبر</p>
     <a href="tel:09140618916" dir="ltr">09140618916</a><br><a href="mailto:contact@zeediet.ir">contact@zeediet.ir</a>
     <div class="map-frame">
-        <iframe title="نقشه محل کلینیک زی دایت در رفسنجان"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3183.243040339225!2d55.98731406288713!3d30.396306054447244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3f00f7002f9f2183%3A0x582a38322e232aea!2z2YXYt9ioINiy2YfYsdinINix2YbYrNio2LEg2qnZhNuM2YbbjNqpIHplZWRpZXQ!5e0!3m2!1sen!2s!4v1782217932188!5m2!1sen!2s"
-            loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <iframe title="map-iframe"
+            src="https://neshan.org/maps/iframe/places/e68bc68202945e84f478581d99880293#c30.396-55.989-18z-0p/30.396134735871666/55.9882634983862"
+            width="600" height="300" allowfullscreen loading="lazy"></iframe>
     </div></div>
     <form action="/consult.php" method="post" id="reservation-form">
     <h3>اطلاعات درخواست</h3><p>زمان انتخابی پس از بررسی توسط کلینیک تأیید می‌شود.</p>
@@ -107,11 +107,14 @@ $articles = [
     <input type="hidden" name="csrf" value="<?= esc($_SESSION['csrf']) ?>">
     <label>نام و نام خانوادگی<input name="name" required maxlength="120" autocomplete="name"></label>
     <label>شماره همراه<input name="phone" type="tel" dir="ltr" required placeholder="09123456789" autocomplete="tel"></label>
-    <div class="fields"><div class="jalali-picker">
-    <label>تاریخ پیشنهادی (شمسی)<input type="text" name="date" dir="ltr" inputmode="numeric" placeholder="۱۴۰۵/۰۱/۰۱" required autocomplete="off"></label>
-    <button class="calendar-toggle" type="button" aria-expanded="false" aria-controls="jalali-calendar" hidden>انتخاب از تقویم</button>
-    <div id="jalali-calendar" class="jalali-calendar" hidden></div></div>
-    <label>ساعت پیشنهادی<input type="time" name="time" required></label></div>
+    <div class="fields">
+    <div class="picker-field jalali-picker">
+    <label>تاریخ پیشنهادی (شمسی)<span class="picker-input"><input type="text" name="date" dir="ltr" inputmode="none" placeholder="۱۴۰۵/۰۱/۰۱" required autocomplete="off" readonly aria-haspopup="dialog" aria-expanded="false" aria-controls="jalali-calendar"><svg class="picker-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span></label>
+    <div id="jalali-calendar" class="picker-panel jalali-calendar" role="dialog" aria-label="انتخاب تاریخ شمسی" hidden></div></div>
+    <div class="picker-field time-picker">
+    <label>ساعت پیشنهادی<span class="picker-input"><input type="text" name="time" dir="ltr" inputmode="none" placeholder="۱۶:۰۰" required autocomplete="off" readonly aria-haspopup="dialog" aria-expanded="false" aria-controls="time-panel"><svg class="picker-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span></label>
+    <div id="time-panel" class="picker-panel time-panel" role="dialog" aria-label="انتخاب ساعت" hidden></div></div>
+    </div>
     <p id="form-message" role="alert" hidden></p>
     <button class="button" type="submit">ثبت درخواست رزرو ←</button>
     </form>

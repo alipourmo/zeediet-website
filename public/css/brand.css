@@ -75,17 +75,33 @@ input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #b52a
 .equipment-copy p{color:var(--muted);font-size:14px;line-height:1.9;flex:1}
 .equipment-copy a{font-size:13px}
 .map-frame{margin-top:22px;border:1px solid #e6c6c6;border-radius:16px;overflow:hidden;background:#fff0ee}
-.map-frame iframe{display:block;width:100%;height:280px;border:0}
-.jalali-picker{position:relative;min-width:0}
-.calendar-toggle{margin-top:5px;border:0;background:transparent;color:var(--green);font:700 12px Vazirmatn,Tahoma,sans-serif;cursor:pointer;padding:2px 0}
-.jalali-calendar{position:absolute;top:100%;right:0;width:min(290px,85vw);z-index:5;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:0 10px 30px #43232c25}
-.jalali-calendar[hidden]{display:none}
-.calendar-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
-.calendar-header button,.calendar-grid button{border:0;background:#fff0ee;color:var(--green);border-radius:8px;cursor:pointer;font:700 14px Vazirmatn,Tahoma,sans-serif;min-height:32px}
+.map-frame iframe{display:block;width:100%;height:300px;border:0}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:end}
+.picker-field{position:relative;min-width:0}
+.picker-field label{display:grid;gap:6px;margin:0}
+.picker-input{position:relative;display:block}
+.picker-input input{height:48px;padding:0 12px 0 38px;cursor:pointer;text-align:center;caret-color:transparent;user-select:none;transition:border-color .15s,background-color .15s}
+.picker-input input:hover{border-color:#c98d94;background:#fffafa}
+.picker-icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:18px;height:18px;color:var(--green);pointer-events:none}
+.picker-panel{position:absolute;top:calc(100% + 6px);width:min(290px,calc(100vw - 48px));z-index:10;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;box-shadow:0 10px 30px #43232c25}
+.picker-panel[hidden]{display:none}
+.jalali-calendar{right:0}
+.time-panel{left:0}
+.calendar-header,.time-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.calendar-header button,.calendar-grid button,.time-hours button,.time-minutes button,.time-done{border:0;background:#fff0ee;color:var(--green);border-radius:8px;cursor:pointer;font:700 14px Vazirmatn,Tahoma,sans-serif;min-height:32px;transition:background-color .15s,color .15s}
+.calendar-header button:hover:not(:disabled),.calendar-grid button:hover:not(:disabled),.time-hours button:hover:not(:disabled),.time-minutes button:hover:not(:disabled){background:#ffdce0}
 .calendar-header button{width:32px;font-size:20px}
 .calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center}
 .calendar-grid span{font-size:12px;color:var(--muted)}
-.calendar-grid button:disabled{opacity:.35;cursor:default}
+.calendar-grid button:disabled,.time-hours button:disabled,.time-minutes button:disabled,.time-done:disabled{opacity:.35;cursor:default}
+.calendar-grid button.is-selected,.time-hours button.is-selected,.time-minutes button.is-selected{background:var(--brand);color:#fff}
+.time-preview{font:700 15px Vazirmatn,Tahoma,sans-serif;color:var(--brand);background:#fff0ee;padding:2px 10px;border-radius:8px}
+.time-section-label{font-size:12px;font-weight:700;color:var(--muted);margin:6px 0 5px}
+.time-hours{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;direction:ltr}
+.time-minutes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;direction:ltr}
+.time-footer{margin-top:10px;display:flex;justify-content:stretch}
+.time-done{width:100%;background:var(--brand);color:#fff;min-height:36px}
+.time-done:hover:not(:disabled){background:#c92d47}
 @media(max-width:800px){
   .nav{min-height:70px}
   .brand img{width:118px;height:36px}

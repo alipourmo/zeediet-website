@@ -35,9 +35,10 @@
         phone.value = normalize(phone.value.trim());
         const message = document.getElementById('form-message');
         const date = window.ZeeCalendar?.toISO(form.elements.date.value);
-        const time = form.elements.time.value;
-        const requested = date ? new Date(date + 'T' + time + ':00+03:30') : null;
-        if (!/^09[0-9]{9}$/.test(phone.value) || !date || !requested || !Number.isFinite(requested.getTime()) || requested <= new Date()) {
+        const time = normalize(form.elements.time.value.trim());
+        const validTime = /^(?:[01][0-9]|2[0-3]):[0-5][0-9]$/.test(time);
+        const requested = date && validTime ? new Date(date + 'T' + time + ':00+03:30') : null;
+        if (!/^09[0-9]{9}$/.test(phone.value) || !date || !validTime || !requested || !Number.isFinite(requested.getTime()) || requested <= new Date()) {
             event.preventDefault();
             message.textContent = 'شماره همراه و زمان آینده را به‌درستی وارد کنید.';
             message.hidden = false;
