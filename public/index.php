@@ -15,10 +15,10 @@ $articles = [
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>زی دایت | کلینیک تغذیه زهرا رنجبر</title>
 <meta name="description" content="کلینیک تغذیه زی دایت در رفسنجان، برنامه غذایی شخصی‌سازی شده با زهرا رنجبر">
-<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=4">
-<script src="/js/jalali.js?v=4" defer></script>
-<script src="/js/site.js?v=4" defer></script>
-<link rel="stylesheet" href="/css/brand.css?v=4">
+<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=5">
+<script src="/js/jalali.js?v=5" defer></script>
+<script src="/js/site.js?v=5" defer></script>
+<link rel="stylesheet" href="/css/brand.css?v=5">
 </head>
 <body>
 <div class="utility"><div class="wrap"><span>کلینیک تغذیه زی دایت <b>·</b> رفسنجان</span><a href="tel:09140618916" dir="ltr">0914 061 8916</a></div></div>
@@ -38,7 +38,16 @@ $articles = [
     <div class="actions"><a class="button" href="#reservation">رزرو وقت مشاوره <span>↖</span></a><a class="text-link" href="/about.php">درباره من ←</a></div>
     </div>
     <div class="portrait-area">
-        <div class="portrait"><img src="/assets/extra-0008.png" alt="زهرا رنجبر، کارشناس ارشد تغذیه بالینی"></div>
+        <div class="portrait hero-video">
+            <img class="video-poster" src="/assets/extra-0056.png" alt="زهرا رنجبر، کارشناس ارشد تغذیه بالینی">
+            <button class="video-play" type="button" aria-label="پخش ویدیو معرفی کلینیک زی دایت">
+                <span class="play-circle" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg></span>
+                <span class="play-label">پخش ویدیو معرفی</span>
+            </button>
+            <video class="hero-video-player" controls playsinline preload="metadata" poster="/assets/extra-0056.png" hidden>
+                <source src="/assets/Dr2.m4v" type="video/mp4">
+            </video>
+        </div>
         <div class="portrait-note"><span class="note-icon">✳</span><div><strong>زهرا رنجبر</strong><small>کارشناس ارشد تغذیه بالینی</small></div></div>
     </div>
 </div></section>

@@ -12,6 +12,7 @@ $parsed = DateTimeImmutable::createFromFormat('!Y-m-d', $date);
 if ($name === '' || mb_strlen($name) > 120 || !preg_match('/^09[0-9]{9}$/', $phone)
     || !$parsed || $parsed->format('Y-m-d') !== $date || $date < date('Y-m-d')
     || !preg_match('/^(?:[01][0-9]|2[0-3]):[0-5][0-9]$/', $time)
+    || $time < '08:00' || $time > '20:00'
     || ($date === date('Y-m-d') && $time <= date('H:i'))
     || time() - ($_SESSION['last_reservation'] ?? 0) < 30) {
     $_SESSION['error'] = true;

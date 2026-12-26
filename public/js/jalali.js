@@ -163,6 +163,8 @@
     const timePanel = timeRoot?.querySelector('.time-panel');
 
     if (timeRoot && timeInput && timePanel) {
+        const MIN_HOUR = 8;
+        const MAX_HOUR = 20;
         const minuteChoices = [0, 15, 30, 45];
         let selHour = null;
         let selMinute = null;
@@ -184,13 +186,13 @@
         };
 
         const isSlotDisabled = (hour, minute, todayFlag, nowHM) => {
+            if (hour < MIN_HOUR || hour > MAX_HOUR || (hour === MAX_HOUR && minute > 0)) return true;
             if (!todayFlag) return false;
             return hour < nowHM.hour || (hour === nowHM.hour && minute <= nowHM.minute);
         };
 
         const isHourDisabled = (hour, todayFlag, nowHM) => {
-            if (!todayFlag) return false;
-            return minuteChoices.every(m => isSlotDisabled(hour, m, true, nowHM));
+            return minuteChoices.every(m => isSlotDisabled(hour, m, todayFlag, nowHM));
         };
 
         const commitTime = (hour, minute) => {
@@ -219,11 +221,11 @@
 
             const hourLabel = document.createElement('div');
             hourLabel.className = 'time-section-label';
-            hourLabel.textContent = 'ساعت';
+            hourLabel.textContent = 'ساعت (۸ صبح تا ۸ شب)';
 
             const hourGrid = document.createElement('div');
             hourGrid.className = 'time-hours';
-            for (let h = 0; h < 24; h++) {
+            for (let h = MIN_HOUR; h <= MAX_HOUR; h++) {
                 const btn = document.createElement('button');
                 btn.type = 'button';
                 btn.textContent = persian(pad2(h));
@@ -250,17 +252,20 @@
                 const btn = document.createElement('button');
                 btn.type = 'button';
                 btn.textContent = persian(pad2(m));
-                const baseHour = selHour !== null ? selHour : (todayFlag ? nowHM.hour : 16);
+                const firstAvailable = (() => {
+                    for (let cand = MIN_HOUR; cand <= MAX_HOUR; cand++) {
+                        if (!isSlotDisabled(cand, m, todayFlag, nowHM)) return cand;
+                    }
+                    return null;
+                })();
                 btn.disabled = selHour !== null
                     ? isSlotDisabled(selHour, m, todayFlag, nowHM)
-                    : isSlotDisabled(baseHour, m, todayFlag, nowHM);
+                    : firstAvailable === null;
                 if (m === selMinute && selHour !== null && !btn.disabled) btn.classList.add('is-selected');
                 btn.onclick = () => {
                     let h = selHour;
                     if (h === null || isSlotDisabled(h, m, todayFlag, nowHM)) {
-                        for (let cand = 0; cand < 24; cand++) {
-                            if (!isSlotDisabled(cand, m, todayFlag, nowHM)) { h = cand; break; }
-                        }
+                        h = firstAvailable;
                     }
                     if (h !== null) {
                         commitTime(h, m);
