@@ -46,7 +46,7 @@ $specialties = [
     </div>
     <div class="portrait-area">
         <div class="portrait"><img src="/assets/extra-0008.png" alt="زهرا رنجبر، کارشناس ارشد تغذیه بالینی"></div>
-        <div class="portrait-note"><span class="note-icon">✳</span><div><strong>زهرا رنجبر</strong><small>کارشناس ارشد تغذیه بالینی · نظام پزشکی ت-۹۱۹۲</small></div></div>
+        <div class="portrait-note"><span class="note-icon"><?= zee_icon('badge', 20) ?></span><div><strong>زهرا رنجبر</strong><small>کارشناس ارشد تغذیه بالینی · نظام پزشکی ت-۹۱۹۲</small></div></div>
     </div>
 </div></section>
 <div class="highlights"><div class="wrap highlight-grid">

@@ -48,7 +48,7 @@ $reviews = [
                 <source src="/assets/Dr2.m4v" type="video/mp4">
             </video>
         </div>
-        <div class="portrait-note"><span class="note-icon">✳</span><div><strong>زهرا رنجبر</strong><small>کارشناس ارشد تغذیه بالینی</small></div></div>
+        <div class="portrait-note"><span class="note-icon"><?= zee_icon('badge', 20) ?></span><div><strong>زهرا رنجبر</strong><small>کارشناس ارشد تغذیه بالینی</small></div></div>
     </div>
 </div></section>
 <div class="highlights"><div class="wrap highlight-grid">
@@ -60,13 +60,13 @@ $reviews = [
     <div class="eyebrow"><i></i> درباره کلینیک</div><h2>سلام، من زهرا رنجبر هستم</h2>
     <p class="intro">کارشناس ارشد تغذیه بالینی و رژیم درمان‌گر هستم. در کلینیک تغذیه زی دایت کنار شما هستم تا سبک زندگی سالم و پایدار را بر اساس برنامه غذایی شخصی‌سازی شده تجربه کنید.</p>
     <div class="features">
-    <?php $icons = [
-        '<path d="M9 3h6M10 3v6l-5 8a3 3 0 0 0 3 4h8a3 3 0 0 0 3-4l-5-8V3M8 15h8"/>',
-        '<circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/>',
-        '<path d="M3 12h4l3-7 4 14 3-7h4"/>',
-        '<path d="M5 3v7a3 3 0 0 0 6 0V3M8 3v18M19 3c-4 3-4 9-4 11h4m0-11v18"/>'
-    ]; foreach ([['روش‌های علمی به‌روز','بر اساس پژوهش‌ها و راهنماهای تغذیه'],['رژیم شخصی‌سازی شده','متناسب با وضعیت جسمانی شما'],['سبک زندگی شما','هماهنگ با سلیقه و شرایط روزمره'],['غذای سفره','با انتخاب‌های آشنا و متنوع']] as $n => [$title,$desc]): ?>
-        <div class="feature"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><?= $icons[$n] ?></svg></span><strong><?= esc($title) ?></strong><small><?= esc($desc) ?></small></div>
+    <?php foreach ([
+        ['flask','روش‌های علمی به‌روز','بر اساس پژوهش‌ها و راهنماهای تغذیه'],
+        ['user','رژیم شخصی‌سازی شده','متناسب با وضعیت جسمانی شما'],
+        ['heart-pulse','سبک زندگی شما','هماهنگ با سلیقه و شرایط روزمره'],
+        ['utensils','غذای سفره','با انتخاب‌های آشنا و متنوع']
+    ] as [$iconName,$title,$desc]): ?>
+        <div class="feature"><span class="symbol"><?= zee_icon($iconName, 25) ?></span><strong><?= esc($title) ?></strong><small><?= esc($desc) ?></small></div>
     <?php endforeach ?>
     </div>
 </section>
@@ -146,15 +146,15 @@ $reviews = [
     <div id="contact"><div class="eyebrow"><i></i> ارتباط با زی دایت</div><h2>درخواست رزرو مشاوره</h2>
     <ul class="contact-list">
         <li>
-            <span class="contact-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.7-7-11a7 7 0 1 1 14 0c0 5.3-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <span class="contact-icon" aria-hidden="true"><?= zee_icon('location', 19) ?></span>
             <span>رفسنجان، بلوار جمهوری، ابتدای کوچه ۲</span>
         </li>
         <li>
-            <span class="contact-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></span>
+            <span class="contact-icon" aria-hidden="true"><?= zee_icon('phone', 19) ?></span>
             <a href="tel:09140618916" dir="ltr">0914 061 8916</a>
         </li>
         <li>
-            <span class="contact-icon" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+            <span class="contact-icon" aria-hidden="true"><?= zee_icon('instagram', 19) ?></span>
             <a href="https://instagram.com/zeediet.ir/" target="_blank" rel="noopener noreferrer" dir="ltr">@zeediet.ir</a>
         </li>
     </ul>
@@ -172,10 +172,10 @@ $reviews = [
     <label>شماره همراه<input name="phone" type="tel" dir="ltr" required placeholder="09123456789" autocomplete="tel"></label>
     <div class="fields">
     <div class="picker-field jalali-picker">
-    <label>تاریخ پیشنهادی (شمسی)<span class="picker-input"><input type="text" name="date" dir="ltr" inputmode="none" placeholder="۱۴۰۵/۰۱/۰۱" required autocomplete="off" readonly aria-haspopup="dialog" aria-expanded="false" aria-controls="jalali-calendar"><svg class="picker-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span></label>
+    <label>تاریخ پیشنهادی (شمسی)<span class="picker-input"><input type="text" name="date" dir="ltr" inputmode="none" placeholder="۱۴۰۵/۰۱/۰۱" required autocomplete="off" readonly aria-haspopup="dialog" aria-expanded="false" aria-controls="jalali-calendar"><?= zee_icon('calendar', 19, 'tp-icon picker-icon') ?></span></label>
     <div id="jalali-calendar" class="picker-panel jalali-calendar" role="dialog" aria-label="انتخاب تاریخ شمسی" hidden></div></div>
     <div class="picker-field time-picker">
-    <label>ساعت پیشنهادی<span class="picker-input"><input type="text" name="time" dir="ltr" inputmode="none" placeholder="۱۶:۰۰" required autocomplete="off" readonly aria-haspopup="dialog" aria-expanded="false" aria-controls="time-panel"><svg class="picker-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span></label>
+    <label>ساعت پیشنهادی<span class="picker-input"><input type="text" name="time" dir="ltr" inputmode="none" placeholder="۱۶:۰۰" required autocomplete="off" readonly aria-haspopup="dialog" aria-expanded="false" aria-controls="time-panel"><?= zee_icon('clock', 19, 'tp-icon picker-icon') ?></span></label>
     <div id="time-panel" class="picker-panel time-panel" role="dialog" aria-label="انتخاب ساعت" hidden></div></div>
     </div>
     <p id="form-message" role="alert" hidden></p>

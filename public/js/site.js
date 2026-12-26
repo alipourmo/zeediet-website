@@ -5,14 +5,23 @@
     if (toggle && nav) {
         toggle.hidden = false;
         nav.parentElement?.classList.add('has-menu-toggle');
-        const close = () => {
-            toggle.setAttribute('aria-expanded', 'false');
-            nav.classList.remove('is-open');
-        };
-        toggle.addEventListener('click', () => {
-            const open = toggle.getAttribute('aria-expanded') !== 'true';
+        const header = nav.closest('header');
+        const closeBtn = nav.querySelector('.menu-close');
+        const setOpen = open => {
             toggle.setAttribute('aria-expanded', String(open));
             nav.classList.toggle('is-open', open);
+            header?.classList.toggle('menu-open', open);
+            document.body.classList.toggle('menu-locked', open);
+        };
+        const close = () => setOpen(false);
+        toggle.addEventListener('click', () => {
+            const open = toggle.getAttribute('aria-expanded') !== 'true';
+            setOpen(open);
+            if (open) closeBtn?.focus();
+        });
+        closeBtn?.addEventListener('click', () => {
+            close();
+            toggle.focus();
         });
         nav.addEventListener('click', event => {
             if (event.target.closest('a')) close();
