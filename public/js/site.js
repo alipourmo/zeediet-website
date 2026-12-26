@@ -4,6 +4,7 @@
     const nav = document.getElementById('main-nav');
     if (toggle && nav) {
         toggle.hidden = false;
+        nav.parentElement?.classList.add('has-menu-toggle');
         const close = () => {
             toggle.setAttribute('aria-expanded', 'false');
             nav.classList.remove('is-open');

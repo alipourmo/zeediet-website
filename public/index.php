@@ -15,18 +15,20 @@ $articles = [
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>زی دایت | کلینیک تغذیه زهرا رنجبر</title>
 <meta name="description" content="کلینیک تغذیه زی دایت در رفسنجان، برنامه غذایی شخصی‌سازی شده با زهرا رنجبر">
-<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css">
-<script src="/js/jalali.js" defer></script>
-<script src="/js/site.js" defer></script>
-<link rel="stylesheet" href="/css/brand.css">
+<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css?v=2">
+<script src="/js/jalali.js?v=2" defer></script>
+<script src="/js/site.js?v=2" defer></script>
+<link rel="stylesheet" href="/css/brand.css?v=2">
 </head>
 <body>
 <div class="utility"><div class="wrap"><span>کلینیک تغذیه زی دایت <b>·</b> رفسنجان</span><a href="tel:09140618916" dir="ltr">0914 061 8916</a></div></div>
 <header><div class="wrap nav">
     <a class="brand" href="/"><img src="/assets/logo.png" alt="ZeeDiet"><span>کلینیک تغذیه</span></a>
-    <button class="menu-toggle" type="button" aria-label="منو" aria-expanded="false" aria-controls="main-nav" hidden><svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6l-12 12"/></svg></button>
     <nav id="main-nav" aria-label="منوی اصلی"><a href="#about">درباره من</a><a href="#plans">برنامه‌های غذایی</a><a href="#equipment">تجهیزات مطب</a><a href="#articles">مجله تغذیه</a><a href="#contact">تماس با ما</a></nav>
-    <a class="button" href="#reservation">رزرو وقت مشاوره ↖</a>
+    <div class="nav-actions">
+        <a class="button" href="#reservation">رزرو وقت مشاوره ↖</a>
+        <button class="menu-toggle" type="button" aria-label="منو" aria-expanded="false" aria-controls="main-nav" hidden><svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6l-12 12"/></svg></button>
+    </div>
 </div></header>
 <main>
 <section class="hero"><div class="wrap hero-grid">
