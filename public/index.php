@@ -1,0 +1,121 @@
+<?php
+require __DIR__.'/../bootstrap.php';
+$success = !empty($_SESSION['success']); $error = !empty($_SESSION['error']);
+unset($_SESSION['success'], $_SESSION['error']);
+$plans = ['رژیم لاغری','رژیم افزایش وزن','اختلالات تغذیه','رژیم بیماری‌ها','کودک و نوجوان','رژیم ورزشکاری','قبل و پس از جراحی','تغذیه لوله‌ای و وریدی','رژیم کتوژنیک'];
+$articles = [
+    [3,'شاخص توده بدنی یا BMI به چه معناست؟','image-0017.png'],
+    [5,'۹ راه برای تأمین آب بدن و هیدراته ماندن','image-0018.jpg'],
+    [4,'باورها و سوالات رایج در مورد تخم مرغ','image-0019.jpg']
+];
+?>
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>زی دایت | کلینیک تغذیه زهرا رنجبر</title>
+<meta name="description" content="کلینیک تغذیه زی دایت در رفسنجان، برنامه غذایی شخصی‌سازی شده با زهرا رنجبر">
+<link rel="icon" href="/assets/image-0002.png"><link rel="stylesheet" href="/css/site.css">
+<script src="/js/jalali.js" defer></script>
+<script src="/js/site.js" defer></script>
+<link rel="stylesheet" href="/css/brand.css">
+</head>
+<body>
+<div class="utility"><div class="wrap"><span>کلینیک تغذیه زی دایت <b>·</b> رفسنجان</span><a href="tel:09140618916" dir="ltr">0914 061 8916</a></div></div>
+<header><div class="wrap nav">
+    <a class="brand" href="/"><img src="/assets/logo.png" alt="ZeeDiet"><span>کلینیک تغذیه</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>منو</button>
+    <nav id="main-nav" aria-label="منوی اصلی"><a href="#about">درباره من</a><a href="#plans">برنامه‌های غذایی</a><a href="#equipment">تجهیزات مطب</a><a href="#articles">مجله تغذیه</a><a href="#contact">تماس با ما</a></nav>
+    <a class="button" href="#reservation">رزرو وقت مشاوره ↖</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+    <div class="hero-copy"><div class="eyebrow"><i></i> کلینیک تخصصی تغذیه زی دایت</div>
+    <h1>زی دایت، برای<br><em>زیبا زیستن</em></h1>
+    <p>تغذیه‌ای متناسب با شما. با برنامه غذایی شخصی‌سازی شده و همراهی زهرا رنجبر، مسیر سلامتی را آغاز کنید.</p>
+    <div class="actions"><a class="button" href="#reservation">رزرو وقت مشاوره <span>↖</span></a><a class="text-link" href="#plans">برنامه‌های غذایی ←</a></div>
+    </div>
+    <div class="portrait-area">
+        <div class="portrait"><img src="/assets/extra-0008.png" alt="زهرا رنجبر، کارشناس ارشد تغذیه بالینی"></div>
+        <div class="portrait-note"><span class="note-icon">✳</span><div><strong>زهرا رنجبر</strong><small>کارشناس ارشد تغذیه بالینی</small></div></div>
+    </div>
+</div></section>
+<div class="highlights"><div class="wrap highlight-grid">
+    <div><span>۰۱</span><strong>مشاوره تخصصی تغذیه</strong></div>
+    <div><span>۰۲</span><strong>برنامه غذایی شخصی</strong></div>
+    <div><span>۰۳</span><strong>متناسب با سبک زندگی</strong></div>
+</div></div>
+<section class="wrap section" id="about">
+    <div class="eyebrow"><i></i> درباره کلینیک</div><h2>سلام، من زهرا رنجبر هستم</h2>
+    <p class="intro">کارشناس ارشد تغذیه بالینی و رژیم درمان‌گر هستم. در کلینیک تغذیه زی دایت کنار شما هستم تا سبک زندگی سالم و پایدار را بر اساس برنامه غذایی شخصی‌سازی شده تجربه کنید.</p>
+    <div class="features">
+    <?php $icons = [
+        '<path d="M9 3h6M10 3v6l-5 8a3 3 0 0 0 3 4h8a3 3 0 0 0 3-4l-5-8V3M8 15h8"/>',
+        '<circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/>',
+        '<path d="M3 12h4l3-7 4 14 3-7h4"/>',
+        '<path d="M5 3v7a3 3 0 0 0 6 0V3M8 3v18M19 3c-4 3-4 9-4 11h4m0-11v18"/>'
+    ]; foreach ([['روش‌های علمی به‌روز','بر اساس پژوهش‌ها و راهنماهای تغذیه'],['رژیم شخصی‌سازی شده','متناسب با وضعیت جسمانی شما'],['سبک زندگی شما','هماهنگ با سلیقه و شرایط روزمره'],['غذای سفره','با انتخاب‌های آشنا و متنوع']] as $n => [$title,$desc]): ?>
+        <div class="feature"><span class="symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><?= $icons[$n] ?></svg></span><strong><?= esc($title) ?></strong><small><?= esc($desc) ?></small></div>
+    <?php endforeach ?>
+    </div>
+</section>
+<section class="section tinted" id="plans"><div class="wrap">
+    <div class="eyebrow"><i></i> خدمات زی دایت</div><h2>برنامه‌های غذایی</h2><p>رژیم‌های متناسب با نیازهای متفاوت شما</p>
+    <div class="plan-grid"><?php foreach ($plans as $index => $plan): ?>
+    <div class="plan"><span class="plan-number"><?= sprintf('%02d', $index+1) ?></span><strong><?= esc($plan) ?></strong></div>
+    <?php endforeach ?></div>
+    <p><a class="text-link" href="#reservation">برای انتخاب برنامه مناسب، درخواست مشاوره دهید ←</a></p>
+</div></section>
+<section class="section equipment" id="equipment"><div class="wrap">
+    <div class="eyebrow"><i></i> امکانات کلینیک</div>
+    <h2>دستگاه‌های لاغری و تجهیزات مطب</h2>
+    <p class="intro">با تجهیزات زی دایت آشنا شوید. انتخاب خدمات پس از مشاوره و بررسی شرایط فردی انجام می‌شود.</p>
+    <div class="equipment-grid">
+    <?php foreach ([
+        ['image-0040.jpg','کویتیشن','دستگاه غیرتهاجمی برای خدمات فرم‌دهی موضعی بدن.'],
+        ['image-0041.jpg','RF','دستگاه رادیوفرکانسی برای خدمات مراقبت از ظاهر پوست.'],
+        ['image-0042.jpg','بادی آنالیز','ارزیابی ترکیب بدن و پیگیری تغییرات شاخص‌های بدنی.'],
+        ['image-0043.jpg','آنالیز کوانتومی RNA','از تجهیزات معرفی‌شده در کلینیک. اعتبار تشخیصی این روش اثبات نشده است.']
+    ] as [$image,$title,$description]): ?>
+        <article class="equipment-card">
+            <img src="/assets/<?= esc($image) ?>" alt="<?= esc($title) ?>" loading="lazy">
+            <div class="equipment-copy"><h3><?= esc($title) ?></h3><p><?= esc($description) ?></p>
+            <a class="text-link" href="#reservation">درخواست مشاوره ←</a></div>
+        </article>
+    <?php endforeach ?>
+    </div>
+</div></section>
+<section class="wrap section" id="articles">
+    <div class="eyebrow"><i></i> دانستنی‌ها</div><h2>مجله تغذیه</h2>
+    <div class="article-grid"><?php foreach ($articles as [$id,$title,$img]): ?>
+    <a class="article" href="/article.php?id=<?= $id ?>"><img src="/assets/<?= $img ?>" alt="" loading="lazy"><strong><?= esc($title) ?></strong><small>مطالعه مطلب ←</small></a>
+    <?php endforeach ?></div>
+</section>
+<section class="section contact" id="reservation"><div class="wrap contact-grid">
+    <div id="contact"><div class="eyebrow"><i></i> ارتباط با زی دایت</div><h2>درخواست رزرو مشاوره</h2>
+    <p>رفسنجان، بلوار طالقانی (سی متری)، روبروی آبشار پسته، مطب زهرا رنجبر</p>
+    <a href="tel:09140618916" dir="ltr">09140618916</a><br><a href="mailto:contact@zeediet.ir">contact@zeediet.ir</a>
+    <div class="map-frame">
+        <iframe title="نقشه محل کلینیک زی دایت در رفسنجان"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3183.243040339225!2d55.98731406288713!3d30.396306054447244!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3f00f7002f9f2183%3A0x582a38322e232aea!2z2YXYt9ioINiy2YfYsdinINix2YbYrNio2LEg2qnZhNuM2YbbjNqpIHplZWRpZXQ!5e0!3m2!1sen!2s!4v1782217932188!5m2!1sen!2s"
+            loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div></div>
+    <form action="/consult.php" method="post" id="reservation-form">
+    <h3>اطلاعات درخواست</h3><p>زمان انتخابی پس از بررسی توسط کلینیک تأیید می‌شود.</p>
+    <?php if ($success): ?><p role="status">درخواست شما ثبت شد.</p><?php endif ?>
+    <?php if ($error): ?><p role="alert">لطفاً اطلاعات و زمان آینده را درست وارد کنید. بین دو درخواست ۳۰ ثانیه فاصله بگذارید.</p><?php endif ?>
+    <input type="hidden" name="csrf" value="<?= esc($_SESSION['csrf']) ?>">
+    <label>نام و نام خانوادگی<input name="name" required maxlength="120" autocomplete="name"></label>
+    <label>شماره همراه<input name="phone" type="tel" dir="ltr" required placeholder="09123456789" autocomplete="tel"></label>
+    <div class="fields"><div class="jalali-picker">
+    <label>تاریخ پیشنهادی (شمسی)<input type="text" name="date" dir="ltr" inputmode="numeric" placeholder="۱۴۰۵/۰۱/۰۱" required autocomplete="off"></label>
+    <button class="calendar-toggle" type="button" aria-expanded="false" aria-controls="jalali-calendar" hidden>انتخاب از تقویم</button>
+    <div id="jalali-calendar" class="jalali-calendar" hidden></div></div>
+    <label>ساعت پیشنهادی<input type="time" name="time" required></label></div>
+    <p id="form-message" role="alert" hidden></p>
+    <button class="button" type="submit">ثبت درخواست رزرو ←</button>
+    </form>
+</div></section>
+</main>
+<footer class="wrap">زی دایت · کلینیک تغذیه زهرا رنجبر</footer>
+</body></html>
