@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-const ASSET_VER = '10';
+const ASSET_VER = '11';
 
 /**
  * Render a Thumbprint-inspired duotone rounded-line SVG icon styled via
